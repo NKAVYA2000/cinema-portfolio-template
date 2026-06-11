@@ -1,0 +1,22 @@
+{
+  "site": {
+    "tagline": "Portfolio"
+  },
+  "hero": {
+    "taglineHighlight": "your headline",
+    "freelanceNote": "Open to new opportunities.",
+    "availableLabel": "Available for work",
+    "pills": ["Skill One", "Skill Two", "Skill Three", "Your City"],
+    "specialistStat": { "value": "Your Focus", "label": "Specialist" }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": ["Years\nexperience", "Projects\nshipped", "Companies\nworked at"]
+  },
+  "footer": {
+    "eyebrow": "Open to interesting problems",
+    "ctaLines": ["Let's build", "something", "worth"],
+    "ctaAccent": "shipping."
+  }
+}

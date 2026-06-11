@@ -1,0 +1,133 @@
+{
+  "name": {
+    "first": "Your",
+    "last": "Name",
+    "full": "Your Name"
+  },
+  "email": "you@example.com",
+  "tagline": "A short, punchy line about what you do and what you care about.",
+  "description": "Your Role based in Your City. One clear sentence about what you build.",
+  "roles": {
+    "short": "Your Role",
+    "detailed": "Title One · Title Two · Title Three"
+  },
+  "location": {
+    "based": "Your City, Country",
+    "availability": "Worldwide",
+    "timezone": "",
+    "timezoneLabel": "LOCAL TIME"
+  },
+  "available": true,
+  "bio": "Write two or three sentences about yourself here. Say what you do, where you have worked, and what you care about. Keep it human and specific, and replace this text in data/profile.json.",
+  "stats": [
+    { "value": "5+",  "label": "Years Experience" },
+    { "value": "10+", "label": "Projects Shipped" },
+    { "value": "3",   "label": "Companies" }
+  ],
+  "skills": [
+    "Skill One",
+    "Skill Two",
+    "Skill Three",
+    "Skill Four",
+    "Skill Five",
+    "Skill Six",
+    "Skill Seven",
+    "Skill Eight"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Your Most Recent Role",
+      "company": "Company One",
+      "companyShort": "COMPANY ONE",
+      "type": "Full-time",
+      "location": "City, Country",
+      "period": "20XX",
+      "periodEnd": "Present",
+      "bullets": [
+        "Describe what you did and the impact you made, with a number if you have one.",
+        "Add another achievement here.",
+        "Add a third point describing scope or ownership."
+      ],
+      "desc": "One line summarizing this role and the team or product.",
+      "tech": ["Tech A", "Tech B", "Tech C"]
+    },
+    {
+      "id": 2,
+      "role": "A Previous Role",
+      "company": "Company Two",
+      "companyShort": "COMPANY TWO",
+      "type": "Full-time",
+      "location": "City, Country",
+      "period": "20XX",
+      "periodEnd": "20XX",
+      "bullets": [
+        "Summarize a key responsibility or result.",
+        "Add another bullet with concrete detail."
+      ],
+      "desc": "One line summarizing this role.",
+      "tech": ["Tech A", "Tech B"]
+    },
+    {
+      "id": 3,
+      "role": "An Earlier Role",
+      "company": "Company Three",
+      "companyShort": "COMPANY THREE",
+      "type": "Internship",
+      "location": "City, Country",
+      "period": "20XX",
+      "periodEnd": "20XX",
+      "bullets": [
+        "Your first steps and what you learned.",
+        "A second point if relevant."
+      ],
+      "desc": "One line summarizing this early role.",
+      "tech": ["Tech A", "Tech B"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Project One",
+      "subtitle": "A short tagline for the project",
+      "type": "Category",
+      "link": "https://github.com/your-username",
+      "image": "/assets/project-placeholder-1.png",
+      "tech": ["Tech A", "Tech B", "Tech C"],
+      "desc": "Describe what this project does, the problem it solves, and the stack you used. Replace the image at public/assets/project-placeholder-1.png."
+    },
+    {
+      "id": 2,
+      "title": "Project Two",
+      "subtitle": "A short tagline for the project",
+      "type": "Category",
+      "link": "https://github.com/your-username",
+      "image": "/assets/project-placeholder-2.png",
+      "tech": ["Tech A", "Tech B"],
+      "desc": "Describe your second project here. Replace the image at public/assets/project-placeholder-2.png."
+    }
+  ],
+  "publications": [
+    {
+      "id": 1,
+      "title": "A Publication, Article, or Talk Title",
+      "platform": "Publisher · Tag",
+      "year": "20XX",
+      "link": "#",
+      "desc": "One or two sentences describing this publication and why it matters."
+    },
+    {
+      "id": 2,
+      "title": "A Second Publication Title",
+      "platform": "Publisher · Tag",
+      "year": "20XX",
+      "link": "#",
+      "desc": "Describe your second publication, article, or talk here."
+    }
+  ],
+  "socials": [
+    { "label": "GitHub",    "href": "https://github.com/your-username" },
+    { "label": "LinkedIn",  "href": "https://www.linkedin.com/in/your-handle/" },
+    { "label": "Instagram", "href": "https://www.instagram.com/your-handle/" }
+  ]
+}
